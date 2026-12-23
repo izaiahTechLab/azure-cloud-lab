@@ -1,4 +1,3 @@
-# azure-cloud-lab
 # Azure Hybrid Identity Lab ☁️
 
 ## Overview
