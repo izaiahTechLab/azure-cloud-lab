@@ -17,7 +17,7 @@ This project demonstrates hybrid identity administration by syncing on-premises 
 - Pokémon faction groups synced from Active Directory
 
 ## Project Walkthrough
-For a full step-by-step breakdown, see the [Project Walkthrough](https://github.com/izaiahTechLab/azure-cloud-lab/blob/main/walkthrough/WALKTHROUGH.md)
+For a full step-by-step breakdown, see the [Project Walkthrough](WALKTHROUGH.md)
 
 ## Skills Demonstrated
 - Microsoft Entra ID administration
