@@ -82,11 +82,3 @@ The Users page lists 28 users. Synced accounts show **On-premises sync: Yes**.
 The Groups page lists 11 security groups, including the lab team groups.
 
 ![Verify groups](12-verify-groups.png)
-
-## Next steps
-
-- Remove Global Administrator from the sync account once it is no longer needed.
-- Sync the domain controller to a reliable NTP source instead of setting the time by hand.
-- Use OU filtering so only the intended users and groups sync.
-- Enable the Active Directory Recycle Bin and configure TPM, as the wizard recommended.
-- Add a verified, routable UPN suffix.
